@@ -16,14 +16,14 @@ never sends a price that the server trusts.
 ## Customer journey
 
 ```
-Google search → homepage (/) → /start/ qualification → $275 deposit → onboarding
+Google search → homepage (/) → /start/ questionnaire → lead saved to Google Sheet → Zoom call
                      └──── secondary: /book/ strategy call
 ```
 
 | Path | Purpose |
 |---|---|
-| `/` | Sales page. Primary CTA **Build My Lead System** → `/start/`. Secondary **Book A Strategy Call** → `/book/`. Website analyzer is a secondary lead magnet. |
-| `/start/` | Short qualification (trade, service, area, website, ads, budget, contact) → project summary → Stripe card payment for the $275 deposit → server-verified success screen. Answers persist in `sessionStorage`. |
+| `/` | Sales page. Primary CTA **Build My Sales Funnel** → `/start/`. Secondary **Book A Strategy Call** → `/book/`. Website analyzer is a secondary lead magnet. |
+| `/start/` | The `NexusLuma-Leads` onboarding questionnaire (source: `public/index.html` of that repo, plus the site's Google tag and `noindex`). 5 questions → package recommendation → lead form → POST to the Apps Script web app in its `LEAD_ENDPOINT` → Zoom booking link. Emits its own events (`questionnaire_started`, `package_selected`, `lead_submitted`, …). The deposit functions below are no longer linked from `/start/`. |
 | `/book/` | Short form, then live Google Calendar slots (if configured) or the Zoom scheduler. |
 
 ## Functions

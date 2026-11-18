@@ -3,7 +3,7 @@
 Nexus Luma builds **lead generation systems for contractors**: website + Google Search Ads setup + conversion/lead tracking + 30 days of campaign management.
 
 - `/` — contractor sales page (static HTML + GSAP)
-- `/start/` — qualification → **$275 deposit** on the **$799** Contractor Lead System (Stripe, amount fixed server-side)
+- `/start/` — onboarding questionnaire from `NexusLuma-Leads` (5 questions → website package → lead form → Zoom booking). Leads go to the "Websites Leads Q4" Google Sheet via Apps Script; no payment is taken. Every homepage "Build My Sales Funnel" CTA opens it.
 - `/book/` — strategy call booking
 - Website analyzer (Claude-powered) as a secondary lead magnet on the homepage
 
