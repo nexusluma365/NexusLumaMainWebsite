@@ -146,6 +146,39 @@ textarea.input{min-height:96px;resize:vertical}
 .price{display:flex;align-items:baseline;gap:8px;margin-bottom:6px}
 .price b{font-size:44px;font-weight:650;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
 .price span{color:var(--muted);font-size:14px}
+.total{margin:0 0 14px;font-size:15px;color:var(--fg)}
+.tl{list-style:none;margin:0 0 14px;padding:0 0 0 16px;border-left:1px solid var(--line-strong);display:grid;gap:10px}
+.tl li{position:relative;font-size:14px}
+.tl li::before{content:"";position:absolute;left:-21px;top:6px;width:9px;height:9px;border-radius:50%;background:var(--bg);border:1.5px solid var(--line-strong)}
+.tl li.now::before{background:var(--accent);border-color:var(--accent)}
+.tl b{display:block;font-weight:600}
+.tl span{color:var(--muted);font-size:13.5px}
+.ben b{font-weight:600}
+.zero.ctasub{color:var(--fg);font-size:14px;margin-top:10px}
+.total b{display:block;margin-top:4px;font-weight:600}
+.tl.stages{gap:14px;margin-bottom:22px}
+.tl.stages details{margin-top:6px}
+.tl.stages summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:500;color:var(--accent)}
+.tl.stages summary::-webkit-details-marker{display:none}
+.tl.stages summary::after{content:"+";font-size:15px;line-height:1}
+.tl.stages details[open] summary::after{content:"\2212"}
+.tl.stages details[open]{margin-top:8px;padding:12px 14px;border-radius:12px;background:var(--surface-2);border:1px solid var(--line)}
+.tl.stages details[open] summary{margin-bottom:8px}
+.st-head{margin:0;font-size:14.5px;font-weight:600;color:var(--fg)}
+.st-lead{margin:2px 0 8px;font-size:13.5px;color:var(--muted)}
+.tl.stages ul{margin:0;padding-left:16px;display:grid;gap:5px;font-size:13.5px;color:var(--muted)}
+.tl.stages ul b{display:inline;color:var(--fg);font-weight:600}
+.tl.stages ul li::before{content:none}
+.tl.stages ul li{list-style:disc}
+.st-note{margin:10px 0 0;font-size:12.5px;color:var(--muted)}
+.st-note b{display:block;color:var(--fg);font-weight:600;font-size:13px}
+.ben-h{margin:0 0 4px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;font-weight:600}
+.ben{border-top:0!important;padding-top:8px!important;gap:7px!important;font-size:14px!important}
+.zero.disclose{font-size:12px;color:var(--faint);margin-top:8px}
+.card > .st-head{margin:2px 0 10px}
+.card > .st-note{margin:0 0 14px;text-align:left;color:var(--fg);font-size:13.5px}
+.inc{align-content:start}
+.sum-row .p{white-space:nowrap}
 .due{display:flex;align-items:center;gap:8px;margin:0 0 16px;padding:9px 12px;border-radius:12px;background:rgba(48,209,88,.10);border:1px solid rgba(48,209,88,.35);font-size:14.5px;font-weight:600;color:var(--fg)}
 .due svg{width:16px;height:16px;color:var(--ok);flex:none}
 .nopay{margin:18px auto 0;display:flex;flex-direction:column;align-items:center;gap:4px;padding:14px 22px;border-radius:18px;background:rgba(48,209,88,.10);border:1px solid rgba(48,209,88,.35);max-width:520px}
@@ -204,6 +237,49 @@ textarea.input{min-height:96px;resize:vertical}
 .book p{margin:0;color:var(--muted);font-size:15px;max-width:40ch}
 .book .btn{text-decoration:none;margin-top:8px}
 .zoom-ic{width:22px;height:22px}
+
+/* The Process screen: white and blue (body.light is set only on that screen) */
+body.light{--bg:#eef3fa;--surface:#fff;--surface-2:#f3f6fb;--line:rgba(15,31,61,.08);--line-strong:rgba(15,31,61,.16);
+  --fg:#0f1f3d;--muted:#5b6b85;--faint:#8a97ad;--accent:#2563eb;--accent-soft:rgba(37,99,235,.08);--accent-line:rgba(37,99,235,.3);color-scheme:light}
+body.light::after{background:radial-gradient(ellipse at 50% 30%,rgba(37,99,235,.08),transparent 60%)}
+body.light .top{background:linear-gradient(var(--bg) 60%,rgba(238,243,250,0))}
+body.light .nopay{background:#fff;border-color:var(--accent-line);box-shadow:0 10px 30px rgba(15,31,61,.06)}
+body.light .grid{align-items:stretch;gap:22px}
+body.light .card{text-align:center;border:0;border-radius:22px;padding:30px 26px 28px;box-shadow:0 18px 50px rgba(15,31,61,.08)}
+body.light .card:hover{transform:translateY(-2px)}
+body.light .card .tags{justify-content:center}
+body.light .card .tag{background:var(--accent-soft);color:var(--accent)}
+body.light .card h2{font-size:19px;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+body.light .card h2::after{content:"";display:block;width:34px;height:3px;border-radius:2px;margin:10px auto 0;background:var(--accent)}
+body.light .card .pos{min-height:0;margin:12px 0 18px}
+body.light .card .price{flex-direction:column;align-items:center;gap:0;margin-bottom:12px}
+body.light .card .price b{font-size:46px;font-weight:400;color:var(--accent)}
+body.light .card .price span{color:var(--accent);font-weight:500}
+body.light .card .total b{display:block}
+body.light .card .due{justify-content:center;text-align:left;background:var(--accent-soft);border-color:transparent;font-weight:500}
+body.light .card .due svg{color:var(--accent)}
+body.light .card > .st-head{margin:6px 0 4px}
+body.light .card .inc{text-align:left;border-top:0;padding-top:8px}
+body.light .card .inc svg{width:18px;height:18px;margin-top:2px;padding:3px;border-radius:50%;background:var(--accent);color:#fff}
+body.light .card > .st-note{text-align:center;color:var(--muted)}
+body.light .btn{align-self:center;width:auto;min-width:200px;min-height:50px;border:0;background:var(--accent);color:#fff;
+  font-size:14.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;box-shadow:0 10px 24px rgba(37,99,235,.28)}
+@media(hover:hover){body.light .btn:hover:not([disabled]){background:#1d4ed8;color:#fff}}
+/* Featured card: solid blue */
+body.light .card.rec{background:linear-gradient(180deg,#2f6bff,#1f56e6);color:#fff;box-shadow:0 30px 70px rgba(37,99,235,.35)}
+body.light .card.rec .tag{background:rgba(255,255,255,.2);color:#fff}
+body.light .card.rec h2::after{background:#fff}
+body.light .card.rec .pos,body.light .card.rec .price b,body.light .card.rec .price span,body.light .card.rec .total,
+body.light .card.rec > .st-note,body.light .card.rec > .st-head,body.light .card.rec .inc,body.light .card.rec .zero{color:#fff}
+body.light .card.rec .due{background:rgba(255,255,255,.16);color:#fff}
+body.light .card.rec .due svg{color:#fff}
+body.light .card.rec .inc svg{background:#fff;color:var(--accent)}
+body.light .card.rec .btn{background:#fff;color:var(--accent);box-shadow:0 10px 24px rgba(10,30,90,.25)}
+@media(hover:hover){body.light .card.rec .btn:hover:not([disabled]){background:#eef3ff;color:var(--accent)}}
+body.light .card > .st-note{margin-top:auto;padding-top:6px}
+body.light .card .pos{min-height:3em}
+body.light .card .total-line{margin:-4px 0 6px;font-size:13.5px;font-weight:600;color:var(--accent)}
+body.light .card.rec .total-line{color:#fff}
 
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.001ms!important;animation-delay:0s!important;transition-duration:.001ms!important}
@@ -314,13 +390,40 @@ const PACKAGES = [
    description:"For growing businesses that want customers to find their services, trust their business, and take the next step.",
    includes:["Professional multi-page website, up to 5 pages","Mobile-responsive design","Service-focused page structure","Clear calls to action","Contact and inquiry forms","Click-to-call functionality","Google Maps integration when relevant","Basic on-page SEO setup","Analytics setup","Two revision rounds"],
    cta:"Choose Customer Connect",zero:"$0 today. Review your project details before any payment."},
-  {id:"growth",name:"Lead Growth System",price:997,
-   positioning:"Give your business a better way to turn visitors into opportunities.",
-   description:"A complete business website designed to guide potential customers from discovering your services to submitting qualified inquiries.",
-   includes:["Premium custom-designed business website, up to 8 pages","Mobile-first conversion-focused design","Dedicated service or offer landing page","Interactive lead generation questionnaire for your customers","Multi-step customer qualification forms","Automated inquiry notifications","Lead capture database or CRM integration","Lead submission confirmation","Conversion event tracking","Basic on-page SEO","Analytics integration","Three revision rounds","Basic handover and training"],
-   cta:"Choose Lead Growth System",zero:"$0 today. No deposit required to submit your request."}
+  {id:"growth",name:"Complete Sales Funnel System",price:2997,start:99,
+   positioning:"From your first strategy session to a fully connected system built to capture, follow up with, and manage potential customers.",
+   stages:[
+    {n:"01",when:"$99 Today",title:"Strategy & Blueprint",head:"Your Business. Your Blueprint.",lead:"Start your project with a personalized strategy designed around your business.",
+     items:[["30-Minute Strategy Consultation","A private session to discuss your business, customers, and goals."],["Business Blueprint","Your ideal customer journey, mapped from first click to inquiry or booking."],["Custom Funnel Strategy","The pages, lead capture methods, and follow-up steps your business needs."],["Project Roadmap","The planned build stages and what happens next."]],
+     note:"<b>Your project starts here. Not just a deposit.</b> Your $99 unlocks onboarding and the strategy phase. Your consultation is scheduled right away; the blueprint and roadmap are delivered after the session within the agreed timeline."},
+    {n:"02",when:"$1,449 Day 14",title:"Funnel Design & Copywriting",head:"Your Funnel Takes Shape.",lead:"We turn your strategy into a professionally designed customer journey.",
+     items:[["Custom Funnel Layout","A page structure designed around your business model."],["Conversion-Focused Copywriting","Headlines, messaging, and calls to action written for your audience."],["Mobile-Responsive Design","A professional experience on desktop, tablet, and mobile."],["Lead Capture Experience","Forms and qualification steps that encourage inquiries."],["Design Review","Review the planned funnel before final integration."]],
+     note:"<b>Your strategy becomes a real, reviewable funnel design.</b> The second payment is due on Day 14. Main production begins after payment clears."},
+    {n:"03",when:"$1,449 Day 30",title:"Complete System & Handoff",head:"Your Complete System. Connected and Ready.",lead:"Your funnel becomes a working customer acquisition system.",
+     items:[["Completed Sales Funnel","Your agreed-upon pages and lead capture forms, built and connected."],["CRM Pipeline","Organize incoming leads and track opportunities."],["Automated Follow-Ups","Agreed-upon email, SMS, and notification workflows configured."],["Appointment Booking","Calendar integration when included in your project scope."],["System Testing","Forms, connections, workflows, and key interactions checked."],["Complete Walkthrough","Learn how to manage and use your finished system."]],
+     note:"<b>No disconnected pieces. One complete system built for your business.</b> The final payment is due on Day 30, before completed system handoff. Final delivery depends on timely payments, approvals, and required client materials."}],
+   benefits:[["Attract the Right Prospects","A funnel built around your ideal customers."],["Capture More Opportunities","Give interested visitors a clear next step."],["Follow Up Automatically","Reduce repetitive manual follow-up."],["Stay Organized","Manage your leads from one CRM pipeline."],["Make Booking Easier","Let prospects schedule when you're available."],["Focus on Your Business","We handle the technical build and connections."]],
+   includes:["Strategy consultation and funnel blueprint","Conversion copywriting and custom funnel design","Lead capture, CRM pipeline, and automated follow-up"],
+   cta:"Start My Project — $99 Today",ctaSub:"$2,997 total · $1,449 Day 14 · $1,449 Day 30",
+   zero:"Your $99 goes toward the complete project investment.",
+   disclose:"GoHighLevel subscription, messaging usage, advertising spend, and optional ongoing services are separate. Full payment terms are provided before checkout."}
 ];
 const pkgById = id => PACKAGES.find(p => p.id === id);
+const STEPS = [
+  {n:"01",tag:"Today",name:"Business Presence",pos:"Give your business a professional place online.",amount:"$99",when:"today",
+   due:"Secure your project and begin onboarding.",head:"Your Business. Your Blueprint.",
+   items:["Personalized project onboarding","30-minute strategy consultation","Blueprint of your ideal customer journey","Custom funnel strategy for your offer","Project roadmap and next steps"],
+   note:"Your project starts here. Not just a deposit."},
+  {n:"02",tag:"Day 14",name:"Customer Connect",pos:"Turn your online presence into more customer conversations.",amount:"$1,449",when:"day 14",
+   due:"Main production begins after payment clears.",head:"Your Funnel Takes Shape.",
+   items:["Custom funnel layout for your business","Conversion-focused copywriting","Mobile-responsive design","Lead capture and qualification forms","Design review before integration"],
+   note:"Your strategy becomes a reviewable design."},
+  {n:"03",tag:"Day 30 · Completion",name:"Complete Sales Funnel System",pos:"A fully connected system to capture, follow up with, and manage customers.",amount:"$1,449",when:"day 30",
+   due:"Final payment before system handoff.",head:"Your Complete System. Connected and Ready.",
+   items:["Completed, connected sales funnel","CRM pipeline to track every lead","Automated email & SMS follow-ups","Appointment booking (when in scope)","System testing and full walkthrough"],
+   note:"Delivery depends on timely payments and approvals.",final:true}
+];
+const money = n => "$" + Number(n).toLocaleString("en-US");
 const labelOf = (qid, oid) => (QUESTIONS.find(q=>q.id===qid).options.find(o=>o.id===oid)||{}).label || "";
 
 /* ───────── State ───────── */
@@ -363,8 +466,8 @@ function bridgeLines(){
   const {goal,status} = S.answers;
   if (goal === "calls" || goal === "quotes") return ["Perfect.","Your business needs more than a good-looking website.","It needs an easier way for customers to reach you.","Let's find the right fit."];
   if (goal === "replace" || status === "new" || status === "improve") return ["Your business has grown.","Your online presence should grow with it.","Let's explore your next step."];
-  if (status === "none") return ["Every great business starts somewhere.","Let's give yours a professional place online.","Here are your options."];
-  return ["Got it.","Let's match your goals to the right package.","Here are your options."];
+  if (status === "none") return ["Every great business starts somewhere.","Let's give yours a professional place online.","Here's how it works."];
+  return ["Got it.","Let's map out your complete system.","Here's how it works."];
 }
 
 /* ───────── Rendering ───────── */
@@ -392,6 +495,7 @@ function render(){
   // Re-renders of the same screen (validation, sending state) shouldn't replay the entrance animation
   S.same = app.dataset.phase === S.phase; app.dataset.phase = S.phase;
   progressWrap.hidden = S.phase !== "quiz";
+  document.body.classList.toggle("light", S.phase === "packages");
   ({intro:renderIntro, quiz:renderQuiz, bridge:renderBridge, packages:renderPackages, lead:renderLead, success:renderSuccess})[S.phase]();
 }
 
@@ -489,7 +593,7 @@ function next(){
 
 function renderBridge(){
   app.innerHTML = "";
-  const ov = playSequence(bridgeLines(), {onDone:() => go("packages"), actions:`<button class="ghost" id="bridgeSkip">Show packages</button>`});
+  const ov = playSequence(bridgeLines(), {onDone:() => go("packages"), actions:`<button class="ghost" id="bridgeSkip">See the process</button>`});
   ov.addEventListener("click", () => go("packages"));
 }
 
@@ -499,33 +603,31 @@ function renderPackages(){
   app.innerHTML = `<section class="screen wide${S.same?" still":""}">
     <div class="pk-head">
       <span class="logo pk-logo" role="img" aria-label="Nexus Luma"></span>
-      <h1>Choose How You Want Your Business to Grow.</h1>
-      <p class="sub">From getting your business online to turning visitors into customer inquiries — choose the solution that fits your goals.</p>
-      <div class="nopay"><b>No payment due today. $0 to get started.</b><span>No credit card required. Just choose the package that's best for you.</span></div>
-      ${rec ? `<p class="recnote"><b>Based on what you've told us, this could be a great fit:</b> ${esc(pkgById(rec.id).name)}</p>` : ""}
+      <h1>The Process</h1>
+      <p class="sub">One complete sales funnel, built in three stages. Each payment moves your business closer to a finished system.</p>
+      <div class="nopay"><b>$99 today to get started.</b><span>$2,997 total · $1,449 on Day 14 · $1,449 on Day 30 · No financing fee</span></div>
     </div>
     <div class="grid">
-      ${PACKAGES.map(p => {
-        const isRec = rec && rec.id === p.id;
-        return `<article class="card${isRec?" rec":""}" aria-labelledby="pk-${p.id}">
-          <div class="tags">${isRec?'<span class="tag blue">Recommended for you</span>':""}${p.popular?'<span class="tag">Most popular</span>':""}</div>
-          <h2 id="pk-${p.id}">${esc(p.name)}</h2>
-          <p class="pos">${esc(p.positioning)}</p>
-          <div class="price"><b>$${p.price}</b><span>one-time</span></div>
-          <p class="due">${I.tick}<span>$0 due today · No credit card required</span></p>
-          <p class="desc">${esc(p.description)}</p>
-          ${isRec ? `<p class="why">${esc(rec.why)}</p>` : ""}
-          <ul class="inc">${p.includes.map(x=>`<li>${I.tick}<span>${esc(x)}</span></li>`).join("")}</ul>
-          <button class="btn full${isRec||(!rec&&p.popular)?" blue":""}" data-pkg="${p.id}">${esc(p.cta)}</button>
-          <p class="zero">${esc(p.zero)}</p>
-        </article>`;}).join("")}
+      ${STEPS.map(s => `<article class="card${s.final?" rec":""}" aria-labelledby="st-${s.n}">
+          <div class="tags"><span class="tag${s.final?" blue":""}">Step ${s.n} · ${esc(s.tag)}</span></div>
+          <h2 id="st-${s.n}">${esc(s.name)}</h2>
+          <p class="pos">${esc(s.pos)}</p>
+          <div class="price"><b>${s.amount}</b><span>${esc(s.when)}</span></div>
+          
+          <p class="due">${I.tick}<span>${esc(s.due)}</span></p>
+          ${s.final ? `<p class="total-line">$2,997 total · Three simple payments</p>` : ""}
+          <p class="st-head">${esc(s.head)}</p>
+          <ul class="inc">${s.items.map(x=>`<li>${I.tick}<span>${esc(x)}</span></li>`).join("")}</ul>
+          <p class="zero st-note">${esc(s.note)}</p>
+          <button class="btn full${s.final?" blue":""}" data-pkg="growth">${s.final ? "Start for $99 Today" : (s.n === "01" ? "Start Today for $99" : "Start My Project")}</button>
+        </article>`).join("")}
     </div>
-    <p class="fine">Prices are one-time project fees, not subscriptions. Hosting, domain registration and renewals, third-party software, and advertising spend are separate where they apply, and we'll confirm them with you before any payment. A website can make it easier for customers to reach you; we don't guarantee traffic, leads, or revenue.</p>
+    <p class="fine">Your $99 goes toward the complete $2,997 project. It is a one-time project fee, not a subscription. Hosting, domain registration and renewals, third-party software (including your GoHighLevel subscription and usage charges), and advertising spend are separate where they apply, and we'll confirm them with you before any payment. The full payment schedule and terms are shown before any payment is collected. A website can make it easier for customers to reach you; we don't guarantee traffic, leads, or revenue.</p>
     ${S.viaQuiz ? "" : `<div class="retake"><button class="link" id="retake">Not sure? Answer 5 quick questions</button></div>`}
     <div class="about">
-      <div><h3>Who it's for</h3><p>Small businesses that need a new website, a redesign of an outdated one, or a site built to capture customer inquiries.</p></div>
-      <div><h3>What happens next</h3><p>Choose a package and send your request. We review your details and contact you to confirm scope before anything is billed.</p></div>
-      <div><h3>No payment today</h3><p>There's no card, deposit, or account needed to request your project.</p></div>
+      <div><h3>Who it's for</h3><p>Businesses that want a connected system to capture leads, follow up automatically, and book more conversations.</p></div>
+      <div><h3>What happens next</h3><p>Send your request. We confirm your project and scope, then send a secure $99 payment link with the full terms.</p></div>
+      <div><h3>Clear payments</h3><p>Three payments: $99 today, $1,449 on Day 14, and $1,449 on Day 30. You approve the full terms before paying.</p></div>
     </div>
   </section>`;
   app.querySelectorAll("[data-pkg]").forEach(b => b.addEventListener("click", () => {
@@ -545,12 +647,12 @@ function renderLead(){
       <input class="input" id="${id}" name="${id}" type="${type}" ${opts.ac?`autocomplete="${opts.ac}"`:""} ${opts.im?`inputmode="${opts.im}"`:""} maxlength="${opts.max||120}" value="${esc(f[id])}" ${er[id]?`aria-invalid="true" aria-describedby="${id}-err"`:""} ${opts.req?"required":""}>
       ${er[id]?`<p class="err" id="${id}-err">${esc(er[id])}</p>`:""}</div>`;
   app.innerHTML = `<section class="screen${S.same?" still":""}">
-    <button class="back" id="toPackages" style="margin:-8px 0 14px">${I.back}Packages</button>
-    <h1>Let's Bring Your Business Online.</h1>
+    <button class="back" id="toPackages" style="margin:-8px 0 14px">${I.back}The Process</button>
+    <h1>${p.start ? "Let's Build Your Sales Funnel." : "Let's Bring Your Business Online."}</h1>
     <p class="sub">You're one step away from getting started. Tell us where to send your project details.</p>
     <div class="summary" aria-label="Selected package">
-      <div class="sum-row"><b>${esc(p.name)}</b><span class="p">$${p.price}</span></div>
-      <div class="sum-meta">One-time project price · $0 due today · No credit card required
+      <div class="sum-row"><b>${esc(p.name)}</b><span class="p">${p.start ? "$" + p.start + " to start" : money(p.price)}</span></div>
+      <div class="sum-meta">${p.start ? "$2,997 total · Today $99 · Day 14 $1,449 · Day 30 $1,449 · No financing fee" : "One-time project price · $0 due today · No credit card required"}
         <ul>${p.includes.slice(0,3).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
         ${a.goal ? `<p style="margin:8px 0 0">Your goal: ${esc(labelOf("goal",a.goal))}</p>` : ""}
       </div>
@@ -566,10 +668,10 @@ function renderLead(){
         <div class="hp" aria-hidden="true"><label for="company_website">Leave this empty</label><input id="company_website" name="company_website" tabindex="-1" autocomplete="off" value="${esc(f.hp)}"></div>
         <label class="consent" for="consent"><input type="checkbox" id="consent" ${f.consent?"checked":""}>
           <span>Send me occasional tips and offers from Nexus Luma. Optional, and you can unsubscribe anytime. We'll contact you about this project request either way.</span></label>
-        <button class="btn blue full" type="submit" id="submitBtn" ${S.submitting?"disabled":""}>${S.submitting?'<span class="spin" aria-hidden="true"></span>Sending request…':"Request My Website — $0 Today"}</button>
+        <button class="btn blue full" type="submit" id="submitBtn" ${S.submitting?"disabled":""}>${S.submitting?'<span class="spin" aria-hidden="true"></span>Sending request…':(p.start ? "Send My Project Request" : "Request My Website — $0 Today")}</button>
       </div>
     </form>
-    <p class="after">No payment and no credit card required. After you send your request, you'll pick a time for a quick Zoom call to go over your project.</p>
+    <p class="after">${p.start ? "Nothing is charged on this page. After we confirm your project, we'll send a secure $99 payment link with the full payment schedule and terms for you to approve." : "No payment and no credit card required. After you send your request, you'll pick a time for a quick Zoom call to go over your project."}</p>
     <p class="privacy">Privacy: we use your details only to respond to this request and, if you opt in above, to send occasional marketing. We don't sell your information. Your name, email, and phone are never shared with analytics tools.</p>
   </section>`;
   const form = app.querySelector("#leadForm");
@@ -682,15 +784,15 @@ function renderSuccess(){
     <div class="book">
       <p class="step">Next step</p>
       <h2>Book Your Free Zoom Call</h2>
-      <p>Pick a time that works for you. We'll walk through your ${esc(p.name)} project and answer your questions. Still $0, no credit card needed.</p>
+      <p>Pick a time that works for you. We'll walk through your ${esc(p.name)} project and answer your questions.${p.start ? "" : " Still $0, no credit card needed."}</p>
       <a class="btn full" id="bookBtn" href="${esc(bookingLink(L))}" target="_blank" rel="noopener"><svg class="zoom-ic" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2.5" y="6" width="13" height="12" rx="3" stroke="currentColor" stroke-width="1.8"/><path d="M15.5 10.5l5-3v9l-5-3" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>Book My Free Zoom Call</a>
       ${BOOKING_URL ? "" : `<p class="demo" style="margin-top:4px">Preview: add your scheduling link to make this button open your calendar.</p>`}
     </div>
     <dl class="receipt">
       <div><dt>Package</dt><dd>${esc(p.name)}</dd></div>
-      <div><dt>Quoted price</dt><dd>$${p.price} one-time</dd></div>
+      <div><dt>${p.start ? "Total" : "Quoted price"}</dt><dd>${money(p.price)} one-time</dd></div>
       ${L && L.business_name ? `<div><dt>Business</dt><dd>${esc(L.business_name)}</dd></div>` : ""}
-      <div><dt>Paid today</dt><dd>$0 · no credit card collected</dd></div>
+      <div><dt>Paid today</dt><dd>${p.start ? "$0 · your $99 payment link follows" : "$0 · no credit card collected"}</dd></div>
     </dl>
     <p class="brandline"><span class="logo" aria-hidden="true"></span>Nexus Luma LLC</p>
     ${L && L.preview ? `<p class="demo">Preview mode: no lead was sent. Connect a lead endpoint to go live.</p>` : ""}
