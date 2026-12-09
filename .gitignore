@@ -16,3 +16,6 @@ analyze-website.js
 .env
 .env.*
 !.env.example
+
+# Affiliate Hub source lives in its own repo/site (NLAffiliateHub); never publish it here.
+Asset/NLAffiliateHub-main 2/

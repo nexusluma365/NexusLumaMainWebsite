@@ -121,3 +121,23 @@
   from = "/api/create-management-subscription"
   to = "/.netlify/functions/create-management-subscription"
   status = 200
+
+# "Become an Affiliate": the Nexus Luma Affiliate Hub runs as its own Netlify site
+# (repo NLAffiliateHub) on affiliates.nexusluma.com. Query strings are passed through.
+[[redirects]]
+  from = "/affiliate"
+  to = "https://affiliates.nexusluma.com/affiliate/signup/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/affiliates"
+  to = "https://affiliates.nexusluma.com/affiliate/signup/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/affiliate/*"
+  to = "https://affiliates.nexusluma.com/affiliate/:splat"
+  status = 302
+  force = true

@@ -618,6 +618,7 @@
     .nav-inner { grid-template-columns: auto 1fr auto; gap: 24px; }
     .nav-actions { display: flex; align-items: center; gap: 10px; justify-self: end; }
     #mainNav .nav-cta { color: #fff; }
+    #mainNav .nav-affiliate { white-space: nowrap; padding: 10px 4px; }
     #mainNav .nav-cta::after, #mainNav .nav-brand::after { display: none; }
 
     /* Hero copy (sits over the existing parallax) */
@@ -1216,6 +1217,7 @@
       .sub-head { flex-direction: column; align-items: flex-start; }
     }
     @media (max-width: 600px) {
+      #mainNav .nav-affiliate { font-size: 12px; }
       .hero-copy h1 { font-size: clamp(1.75rem, 8.2vw, 2.3rem); }
       .hero-copy > p { font-size: .95rem; margin-top: 12px; }
       .hero-ctas { flex-wrap: nowrap; gap: 8px; margin-top: 18px; }
@@ -1443,6 +1445,7 @@
         <span class="brand-name">Nexus Luma</span>
       </a>
       <div class="nav-actions">
+        <a class="nav-affiliate" href="/affiliate" data-track="affiliate_link_clicked" data-track-location="nav">Become an Affiliate</a>
         <a class="nav-cta nav-cta-funnel" href="/start/" data-track="lead_system_cta_clicked" data-track-location="nav">Build My Sales Funnel</a>
       </div>
     </div>
@@ -2152,6 +2155,7 @@
           <li><a href="#results">Our Work</a></li>
           <li><a href="#faq">FAQ</a></li>
           <li><a href="/book/" data-track="strategy_call_clicked" data-track-location="footer">Book Strategy Call</a></li>
+          <li><a href="/affiliate" data-track="affiliate_link_clicked" data-track-location="footer">Become an Affiliate</a></li>
         </ul>
       </nav>
       <div class="footer-legal">
