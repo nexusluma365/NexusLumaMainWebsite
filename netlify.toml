@@ -141,3 +141,85 @@
   to = "https://affiliates.nexusluma.com/affiliate/:splat"
   status = 302
   force = true
+
+# Security: the site is published from the repo root, so keep source code, Apps Script,
+# internal docs and the old duplicate homepage from being served. Functions are unaffected
+# (they are reached through /.netlify/functions/ and /api/*, not these paths).
+[[redirects]]
+  from = "/netlify/*"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/google-apps-script/*"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/google-apps-script.js"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/docs/*"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/scripts/*"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/nexus-luma-questionnaire/*"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/css/NexusLuma-Leads-main/*"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/README.md"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/package.json"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/package-lock.json"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/index (1).html"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/index%20(1).html"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/nexus-luma-white-butter-smooth-optimized2.code-workspace"
+  to = "/404"
+  status = 404
+  force = true
+
