@@ -630,6 +630,10 @@
     .hero-copy h1 { font-size: clamp(2rem, 4.3vw, 3.7rem); line-height: 1.04; font-weight: 900; letter-spacing: -.025em; text-shadow: 0 12px 40px rgba(0,0,0,.45); }
     .hero-copy > p { max-width: 690px; margin: 16px auto 0; color: rgba(255,255,255,.82); font-size: clamp(1rem, 1.5vw, 1.18rem); line-height: 1.55; }
     .hero-ctas { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 24px; }
+    .hero-scroll { display: inline-flex; align-items: center; justify-content: center; width: 54px; height: 54px; margin-top: 28px; border-radius: 999px; color: #fff; background: rgba(12,14,22,.55); border: 1px solid rgba(255,255,255,.24); animation: heroScrollBob 1.8s ease-in-out infinite; transition: background .2s; }
+    .hero-scroll:hover { background: rgba(255,255,255,.16); }
+    @keyframes heroScrollBob { 50% { transform: translateY(8px); } }
+    @media (prefers-reduced-motion: reduce) { .hero-scroll { animation: none; } }
     .btn-glass { color: #fff; background: rgba(12,14,22,.55); border-color: rgba(255,255,255,.24); }
     .btn-glass:hover { transform: translateY(-2px); background: rgba(255,255,255,.16); }
     .hero-trust { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 22px; margin-top: 22px; color: rgba(255,255,255,.8); font-size: .88rem; font-weight: 750; }
@@ -1456,14 +1460,13 @@
     <div class="hero-sticky">
       <div class="hero-bg-parallax"></div>
       <div class="hero-parallax-overlay"></div>
-      <div class="mask-text" aria-hidden="true">Success</div>
+      <div class="mask-text" aria-hidden="true">NEXUS</div>
       <div class="hero-scrim" aria-hidden="true"></div>
       <div class="hero-copy">
-        <h1>Websites That <span>Convert.</span></h1>
-        <div class="hero-ctas">
-          <a class="btn btn-primary" id="heroPrimaryCta" href="/start/" data-track="lead_system_cta_clicked" data-track-location="hero">Build My Sales Funnel</a>
-          <a class="btn btn-glass" href="#how-it-works">See Exactly What's Included</a>
-        </div>
+        <h1>We Build Websites That <span>Convert.</span></h1>
+        <a class="hero-scroll" href="#overview" aria-label="Scroll down">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15M5 12l7 7 7-7"/></svg>
+        </a>
       </div>
       <div class="reveal-copy">
         <h2>You Need More Than a Landing Page. <span>You Need a Funnel Built to Sell.</span></h2>
