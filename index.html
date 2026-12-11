@@ -625,7 +625,7 @@
     /* padding-top nudges the glyphs down so their ink (not the line box) is centered. */
     .mask-text { padding-top: 0.28em; padding-bottom: calc(var(--hero-copy-bottom) + 334px); font-size: clamp(6rem, min(23vw, 21vh), 27.7rem); }
     .hero-scrim { position: absolute; left: 0; right: 0; bottom: 0; height: 68%; background: linear-gradient(180deg, rgba(2,3,8,0) 0%, rgba(2,3,8,.72) 46%, rgba(2,3,8,.92) 100%); pointer-events: none; z-index: 2; }
-    .hero-copy { position: absolute; left: 0; right: 0; bottom: var(--hero-copy-bottom); z-index: 3; width: min(900px, 100%); margin: 0 auto; padding: 0 20px; text-align: center; color: #fff; }
+    .hero-copy { position: absolute; left: 0; right: 0; bottom: var(--hero-copy-bottom); z-index: 3; width: min(1400px, 100%); margin: 0 auto; padding: 0 20px; text-align: center; color: #fff; }
     .hero-eyebrow { color: #9fd3dd; font-size: 12px; font-weight: 900; letter-spacing: .22em; text-transform: uppercase; margin-bottom: 14px; }
     .hero-copy h1 { font-size: clamp(2rem, 4.3vw, 3.7rem); line-height: 1.04; font-weight: 900; letter-spacing: -.025em; text-shadow: 0 12px 40px rgba(0,0,0,.45); }
     .hero-copy > p { max-width: 690px; margin: 16px auto 0; color: rgba(255,255,255,.82); font-size: clamp(1rem, 1.5vw, 1.18rem); line-height: 1.55; }
@@ -697,7 +697,7 @@
     .js [data-reveal].is-in { opacity: 1; transform: none; }
 
     /* Hero copy (over the existing parallax) */
-    .hero-copy h1 { font-size: clamp(2.1rem, 4.6vw, 4rem); }
+    .hero-copy h1 { font-size: clamp(3rem, 7vw, 7.5rem); line-height: .98; }
     .hero-copy h1 span { display: block; background: linear-gradient(90deg, #9fd3dd 0%, #60a5fa 100%); -webkit-background-clip: text; background-clip: text; color: transparent; text-shadow: none; }
     .hero-copy .btn-primary { box-shadow: 0 16px 40px rgba(37,99,235,.45), 0 0 0 1px rgba(147,197,253,.25) inset; }
 
@@ -1222,7 +1222,7 @@
     }
     @media (max-width: 600px) {
       #mainNav .nav-affiliate { font-size: 12px; }
-      .hero-copy h1 { font-size: clamp(1.75rem, 8.2vw, 2.3rem); }
+      .hero-copy h1 { font-size: clamp(2.4rem, 11.5vw, 3.4rem); }
       .hero-copy > p { font-size: .95rem; margin-top: 12px; }
       .hero-ctas { flex-wrap: nowrap; gap: 8px; margin-top: 18px; }
       .hero-ctas .btn { flex: 1 1 0; padding: 13px 10px; font-size: .86rem; min-height: 48px; }
