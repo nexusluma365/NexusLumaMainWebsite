@@ -631,6 +631,7 @@
     .hero-copy > p { max-width: 690px; margin: 16px auto 0; color: rgba(255,255,255,.82); font-size: clamp(1rem, 1.5vw, 1.18rem); line-height: 1.55; }
     .hero-ctas { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 24px; }
     .hero-scroll { display: inline-flex; align-items: center; justify-content: center; width: 54px; height: 54px; margin-top: 28px; border-radius: 999px; color: #fff; background: rgba(12,14,22,.55); border: 1px solid rgba(255,255,255,.24); animation: heroScrollBob 1.8s ease-in-out infinite; transition: background .2s; }
+    .hero-scroll-label { margin: 12px 0 0; color: rgba(255,255,255,.75); font-size: .8rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
     .hero-scroll:hover { background: rgba(255,255,255,.16); }
     @keyframes heroScrollBob { 50% { transform: translateY(8px); } }
     @media (prefers-reduced-motion: reduce) { .hero-scroll { animation: none; } }
@@ -1146,6 +1147,10 @@
     .of-sched .is-now dt, .of-sched .is-now dd { color: var(--blue); font-weight: 700; }
     .of-sched .of-total { border-top: 1px solid #cfdcf2; font-weight: 700; color: var(--head); }
     .of-pay .plan-note { margin-top: 14px; text-align: left; }
+    .of-pay-h { margin-top: 18px; font-family: var(--font-head); font-size: clamp(1.45rem, 2.4vw, 1.9rem); font-weight: 800; line-height: 1.2; letter-spacing: -.02em; color: var(--head); }
+    .of-wins { list-style: none; margin-top: 22px; padding: 16px 18px; border-radius: 14px; text-align: left; background: #fff; border: 1px solid #dbe5f4; display: grid; gap: 10px; }
+    .of-wins li { display: flex; gap: 10px; align-items: flex-start; font-size: .95rem; font-weight: 600; color: var(--head); }
+    .of-wins .i { flex: 0 0 18px; width: 18px; height: 18px; margin-top: 2px; color: var(--blue); }
     .of-fit { max-width: 1040px; margin: 22px auto 0; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 20px 26px; border-radius: 18px; background: #fff; border: 1px solid #dbe5f4; box-shadow: 0 16px 40px rgba(7,19,48,.08); position: relative; z-index: 1; }
     .of-fit b { display: block; font-family: var(--font-head); font-size: 1.1rem; color: var(--head); }
     .of-fit span { display: block; margin-top: 2px; color: #475569; }
@@ -1467,6 +1472,7 @@
         <a class="hero-scroll" href="#overview" aria-label="Scroll down">
           <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15M5 12l7 7 7-7"/></svg>
         </a>
+        <div class="hero-scroll-label">Scroll To Learn More</div>
       </div>
       <div class="reveal-copy">
         <h2>You Need More Than a Landing Page. <span>You Need a Funnel Built to Sell.</span></h2>
@@ -1860,12 +1866,12 @@
     <div class="gh-wrap">
       <div class="gh-center" data-reveal>
         <p class="of-eyebrow">Your Complete Sales Funnel Starts Here.</p>
-        <h2 class="gh-h2" id="offer-title">Get Started for Just <span>$99.</span></h2>
-        <p class="gh-lead">You don't need to figure everything out yourself. We'll help you turn your business goals into a clear funnel strategy, then build the connected system behind it.</p>
+        <h2 class="gh-h2" id="offer-title">Stop Losing Leads. <span>Start Today.</span></h2>
+        <p class="gh-lead">Every day without a funnel, interested buyers slip away. Tell us about your business and we'll plan, build and launch the system that turns visitors into booked calls and paying customers, done for you.</p>
       </div>
       <div class="of-card" data-reveal>
         <div class="of-unlock">
-          <p class="of-h">Here's what your $99 unlocks today:</p>
+          <p class="of-h">Here's what happens when you get started:</p>
           <ol class="of-steps">
             <li><span class="of-num">01</span><div><b>Your Project Onboarding</b><p>Tell us about your business, your offer, and the customers you want to reach.</p></div></li>
             <li><span class="of-num">02</span><div><b>Your Private Strategy Session</b><p>Meet with us for 30 minutes to map out your customer journey and discuss your funnel.</p></div></li>
@@ -1888,19 +1894,15 @@
         </div>
         <div class="of-pay">
           <p class="pm-label">Complete Sales Funnel Build</p>
-          <p class="pm-start"><b>$99</b><span>today</span></p>
-          <a class="btn-cta" href="/start/" data-track="lead_system_cta_clicked" data-track-location="offer"><b>Start My Project for $99</b><small>$2,997 total · $99 today · Two remaining payments</small></a>
-          <p class="of-credit">Your $99 is credited toward your complete $2,997 build.</p>
-          <div class="of-sched">
-            <p class="of-sched-h">Payment Schedule</p>
-            <dl>
-              <div class="is-now"><dt>Today</dt><dd>$99</dd></div>
-              <div><dt>Day 14</dt><dd>$1,449</dd></div>
-              <div><dt>Day 30</dt><dd>$1,449</dd></div>
-              <div class="of-total"><dt>Total</dt><dd>$2,997</dd></div>
-            </dl>
-          </div>
-          <p class="plan-note">No financing fee. GoHighLevel subscription, usage charges, and ad spend are separate. Exact payment dates, terms, and authorization for future payments are shown before checkout.</p>
+          <p class="of-pay-h">Your new funnel could be capturing leads in weeks, not months.</p>
+          <a class="btn-cta" href="/start/" data-track="lead_system_cta_clicked" data-track-location="offer"><b>Get Started Now</b><small>Start with a quick questionnaire about your business</small></a>
+          <ul class="of-wins">
+            <li><svg class="i"><use href="#i-check"/></svg>A funnel built around your offer</li>
+            <li><svg class="i"><use href="#i-check"/></svg>Every lead captured and followed up automatically</li>
+            <li><svg class="i"><use href="#i-check"/></svg>Prospects guided to book a call or buy</li>
+            <li><svg class="i"><use href="#i-check"/></svg>Done for you, no tech skills needed</li>
+          </ul>
+          <p class="plan-note">GoHighLevel subscription, usage charges, and ad spend are separate. Pricing and payment terms are shown before checkout.</p>
         </div>
       </div>
       <div class="of-fit" data-reveal>
